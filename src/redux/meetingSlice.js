@@ -8,11 +8,12 @@ export const meetingSlice = createSlice({
     },
     reducers: {
         addMeeting : (state,action) => {
-            const {title,date,id} = action.payload;
+            const {title, date, id, mode} = action.payload;
             state.list.push({
                 id,
                 title,  
                 date,
+                mode,
                 important: false,
             });
             localStorage.setItem("meetings",JSON.stringify(state.list))
