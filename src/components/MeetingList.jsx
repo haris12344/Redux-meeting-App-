@@ -18,6 +18,7 @@ function MeetingList() {
           <div className="text-center sm:text-left w-full">
             <h1 className="font-bold text-2xl">Meeting Title : {meeting.title}</h1>
             <h1 className="font-semibold text-2xl">Meeting Date : {meeting.date}</h1>
+            <h1 className="font-semibold text-2xl">Meeting Time : {meeting.time}</h1>
             <h1 className="font-semibold text-2xl">Meeting mode : {meeting.mode}</h1>
             <button disabled={meeting.important} onClick={()=>{
               dispatch(toggleImportant(meeting.id))

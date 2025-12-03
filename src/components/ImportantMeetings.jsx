@@ -13,6 +13,7 @@ function ImportantMeetings() {
         <div className=" p-6 bg-yellow-200 rounded-lg text-black cursor-pointer shadow-lg hover:shadow-blue-600/30">
           <h1 className="font-black text-center sm:text-left text-2xl">Meeting title : {im.title}</h1>
           <h1 className="font-bold text-xl text-center sm:text-left">Meeting date : {im.date}</h1>
+          <h1 className="font-bold text-xl text-center sm:text-left">Meeting time : {im.time}</h1>
           <h1 className="font-bold text-xl text-center sm:text-left">Meeting mode : {im.mode}</h1>
         </div>
       </div>
